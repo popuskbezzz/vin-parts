@@ -1,0 +1,10 @@
+*.class
+__pycache__/
+*.pyc
+.venv/
+.env
+.env.*
+*.dump
+*.backup
+.DS_Store
+validation_results.json
